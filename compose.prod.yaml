@@ -1,0 +1,20 @@
+name: nest-starter
+
+services:
+  app:
+    build:
+      context: .
+      target: production
+    image: nest-starter:production
+    init: true
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8000}:${APP_PORT:-8000}"
+    environment:
+      APP_PORT: ${APP_PORT:-8000}
+      APP_ADDR: ${APP_ADDR:-0.0.0.0}
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./config:/app/config:ro
