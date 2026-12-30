@@ -1,3 +1,10 @@
 [app]
 port = "${APP_PORT:-8000}"
 addr = "${APP_ADDR:-0.0.0.0}"
+
+[database]
+host = "${DB_HOST:-localhost}"
+port = "${DB_PORT:-5432}"
+name = "${DB_NAME:-nest_starter}"
+user = "${DB_USER:-postgres}"
+password = "${DB_PASSWORD:-postgres}"

@@ -4,7 +4,7 @@ import { ZodValidationPipe } from "nestjs-zod"
 import request from "supertest"
 import { describe, expect, it } from "vitest"
 
-import { UsersModule } from "../src/users/users.js"
+import { UsersModule } from "../src/users/users.ts"
 
 describe("users", () => {
 	it("validates", async () => {

@@ -3,6 +3,7 @@ import { IsDefined, ValidateNested } from "class-validator"
 import { fileLoader, TypedConfigModule } from "nest-typed-config"
 import { join } from "node:path"
 
+import { DatabaseConfig } from "../shared/database/database.config.ts"
 import { AppConfig } from "./app.config.ts"
 
 export class RootConfig {
@@ -10,6 +11,11 @@ export class RootConfig {
 	@ValidateNested()
 	@Type(() => AppConfig)
 	app!: AppConfig
+
+	@IsDefined()
+	@ValidateNested()
+	@Type(() => DatabaseConfig)
+	database!: DatabaseConfig
 }
 
 export const ConfigModule = TypedConfigModule.forRoot({
