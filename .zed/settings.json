@@ -1,13 +1,19 @@
 {
 	"hard_tabs": true,
 	"format_on_save": "on",
+	"file_scan_exclusions": [
+		"**/node_modules/**",
+		"**/.git/**",
+		"**/target/**",
+		"**/routeTree.gen.ts",
+		"**/dist/**",
+		"**/build/**",
+		"**/.pnpm-store/**",
+		"tsconfig.build.tsbuildinfo"
+	],
 	"languages": {
 		"TypeScript": {
-			"language_servers": [
-				"oxlint",
-				"oxfmt",
-				"..."
-			],
+			"language_servers": ["oxlint", "oxfmt", "..."],
 			"prettier": {
 				"allowed": false
 			},
@@ -23,11 +29,7 @@
 			]
 		},
 		"JavaScript": {
-			"language_servers": [
-				"oxlint",
-				"oxfmt",
-				"..."
-			],
+			"language_servers": ["oxlint", "oxfmt", "..."],
 			"prettier": {
 				"allowed": false
 			},
@@ -43,10 +45,7 @@
 			]
 		},
 		"JSON": {
-			"language_servers": [
-				"oxfmt",
-				"..."
-			],
+			"language_servers": ["oxfmt", "..."],
 			"prettier": {
 				"allowed": false
 			},
@@ -60,10 +59,7 @@
 			"tab_size": 2
 		},
 		"JSONC": {
-			"language_servers": [
-				"oxfmt",
-				"..."
-			],
+			"language_servers": ["oxfmt", "..."],
 			"prettier": {
 				"allowed": false
 			},
