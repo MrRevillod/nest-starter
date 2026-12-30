@@ -94,6 +94,16 @@
 					"fixKind": "safe_fix"
 				}
 			}
+		},
+		"vtsls": {
+			"settings": {
+				"vtsls": {
+					"autoUseWorkspaceTsdk": true
+				},
+				"typescript": {
+					"tsdk": "node_modules/.pnpm/typescript@6.0.3/node_modules/typescript/lib"
+				}
+			}
 		}
 	}
 }

@@ -33,6 +33,7 @@
 		"@nestjs/platform-fastify": "12.7.6",
 		"class-transformer": "0.5.1",
 		"class-validator": "0.14.4",
+		"mikro-orm-temporal": "2.0.3",
 		"nest-typed-config": "2.10.1",
 		"nestjs-zod": "5.6.0",
 		"reflect-metadata": "^0.2.2",
