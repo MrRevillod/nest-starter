@@ -1,0 +1,8 @@
+# Protección contra ataques de supply chain
+minimumReleaseAge: 10080 # solo versiones con 7 días o más (en minutos)
+minimumReleaseAgeStrict: true
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 43200 # no exige trust a versiones de más de 30 días
+blockExoticSubdeps: true
+strictDepBuilds: true
+savePrefix: '' # versiones exactas en package.json
