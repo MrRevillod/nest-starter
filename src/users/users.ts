@@ -1,16 +1,17 @@
 import { Body, Controller, Injectable, Module, Post } from "@nestjs/common"
+import { createZodDto } from "nestjs-zod"
 import { z } from "zod"
 
 export const createUserSchema = z.strictObject({
 	email: z.email(),
 	age: z.coerce.number().int().min(18),
 })
-export type CreateUser = z.infer<typeof createUserSchema>
+export class CreateUserDto extends createZodDto(createUserSchema) {}
 
 @Injectable()
 export class UsersService {
-	create(dto: CreateUser) {
-		return { id: 1, ...dto }
+	create(dto: CreateUserDto) {
+		return { id: 1, email: dto.email, age: dto.age }
 	}
 }
 
@@ -19,7 +20,7 @@ export class UsersController {
 	constructor(private readonly users: UsersService) {}
 
 	@Post()
-	create(@Body({ schema: createUserSchema }) dto: CreateUser) {
+	create(@Body() dto: CreateUserDto) {
 		return this.users.create(dto)
 	}
 }
