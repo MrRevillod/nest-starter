@@ -1,12 +1,9 @@
 import { Module } from "@nestjs/common"
 
-import { AppController } from "./app.controller.js"
-import { AppService } from "./app.service.js"
-import { UsersModule } from "./users/users.js"
+import { ConfigModule } from "./config/root.config.ts"
+import { UsersModule } from "./users/users.ts"
 
 @Module({
-	imports: [UsersModule],
-	controllers: [AppController],
-	providers: [AppService],
+	imports: [ConfigModule, UsersModule],
 })
 export class AppModule {}
