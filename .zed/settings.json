@@ -9,7 +9,8 @@
 		"**/dist/**",
 		"**/build/**",
 		"**/.pnpm-store/**",
-		"tsconfig.build.tsbuildinfo"
+		"tsconfig.build.tsbuildinfo",
+		"**/pnpm-lock.yaml"
 	],
 	"languages": {
 		"TypeScript": {
@@ -73,7 +74,15 @@
 		},
 		"YAML": {
 			"hard_tabs": false,
-			"tab_size": 2
+			"tab_size": 2,
+			"language_servers": ["oxfmt", "..."],
+			"formatter": [
+				{
+					"language_server": {
+						"name": "oxfmt"
+					}
+				}
+			]
 		}
 	},
 	"lsp": {
