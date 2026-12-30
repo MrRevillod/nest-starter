@@ -5,4 +5,4 @@ trustPolicy: no-downgrade
 trustPolicyIgnoreAfter: 43200 # no exige trust a versiones de más de 30 días
 blockExoticSubdeps: true
 strictDepBuilds: true
-savePrefix: '' # versiones exactas en package.json
+savePrefix: "" # versiones exactas en package.json
